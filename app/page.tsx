@@ -439,10 +439,26 @@ export default function App() {
               </div>
             </div>
 
+            {/* Ledger API */}
+            <div className="bg-white border border-blue-100 rounded-2xl p-6 shadow-sm flex flex-col justify-between space-y-4">
+              <div className="space-y-3">
+                <div className="font-mono text-xs text-blue-600 font-semibold">/02 • PERSONAL PROJECT</div>
+                <h3 className="font-serif text-xl font-bold text-[#172554]">Double-Entry Ledger API</h3>
+                <p className="text-xs text-slate-600 leading-relaxed">
+                  REST API built in Go for a double-entry ledger, leveraging PostgreSQL transactions to guarantee atomic, balanced transfers between accounts with idempotency keys, row-level locking against double-spends, and integration tests.
+                </p>
+              </div>
+              <div className="space-y-2 pt-2 border-t border-slate-100 font-mono text-[11px]">
+                <div className="text-slate-500">
+                  <span className="text-slate-400">STACK:</span> Go (Golang) • PostgreSQL • Docker
+                </div>
+              </div>
+            </div>
+
             {/* McHack */}
             <div className="bg-white border border-blue-100 rounded-2xl p-6 shadow-sm flex flex-col justify-between space-y-4">
               <div className="space-y-3">
-                <div className="font-mono text-xs text-slate-400">/02 • HACKATHON</div>
+                <div className="font-mono text-xs text-slate-400">/03 • HACKATHON</div>
                 <h3 className="font-serif text-xl font-bold text-[#172554]">Automated Expense Categorizer</h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
                   Web application for invoice management and automated expense breakdown. Integrated custom AI APIs to analyze and categorize user spending patterns in real-time.
@@ -458,7 +474,7 @@ export default function App() {
             {/* ConUHacks */}
             <div className="bg-white border border-blue-100 rounded-2xl p-6 shadow-sm flex flex-col justify-between space-y-4">
               <div className="space-y-3">
-                <div className="font-mono text-xs text-slate-400">/03 • HACKATHON</div>
+                <div className="font-mono text-xs text-slate-400">/04 • HACKATHON</div>
                 <h3 className="font-serif text-xl font-bold text-[#172554]">ConUHacks Web Platform</h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
                   Collaborative full-stack web application designed and shipped during a 24-hour sprint in a 4-person team.
@@ -474,7 +490,7 @@ export default function App() {
             {/* CodeJam */}
             <div className="bg-white border border-blue-100 rounded-2xl p-6 shadow-sm flex flex-col justify-between space-y-4">
               <div className="space-y-3">
-                <div className="font-mono text-xs text-slate-400">/04 • HACKATHON</div>
+                <div className="font-mono text-xs text-slate-400">/05 • HACKATHON</div>
                 <h3 className="font-serif text-xl font-bold text-[#172554]">AI Video & Numerical Recognition</h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
                   Python-based video enhancement engine featuring AI-driven pattern matching and numerical recognition tools.
